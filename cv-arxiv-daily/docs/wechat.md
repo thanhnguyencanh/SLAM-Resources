@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-> Updated on 2026.12.04
+> Updated on 2026.12.05
 
 <details>
   <summary>Table of Contents</summary>
@@ -32,6 +32,8 @@
 
 ## SLAM
 
+- 2026-12-03, **Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes**, Gaia Borghi et.al., Paper: [http://arxiv.org/abs/2612.06255v1](http://arxiv.org/abs/2612.06255v1)
+- 2026-12-03, **SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos**, Yuzheng Liu et.al., Paper: [http://arxiv.org/abs/2612.05911v1](http://arxiv.org/abs/2612.05911v1), Code: **[https://github.com/PKU-VCL-3DV/SLAM3R-V2](https://github.com/PKU-VCL-3DV/SLAM3R-V2)**
 - 2026-12-03, **UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions**, Weisheng Gong et.al., Paper: [http://arxiv.org/abs/2612.05393v1](http://arxiv.org/abs/2612.05393v1)
 - 2026-12-02, **WildFlow: Monocular Dynamic SLAM via Online Flow Residual Learning**, Namtae Kim et.al., Paper: [http://arxiv.org/abs/2612.03881v1](http://arxiv.org/abs/2612.03881v1)
 - 2026-12-01, **RACE: Real-Time Adaptive Camera Calibration via Control Theory**, Hemant Kumar et.al., Paper: [http://arxiv.org/abs/2612.02807v1](http://arxiv.org/abs/2612.02807v1)
@@ -1350,7 +1352,7 @@
 - 2021-12-25, **Edge Robotics: Edge-Computing-Accelerated Multi-Robot Simultaneous Localization and Mapping**, Peng Huang et.al., Paper: [http://arxiv.org/abs/2112.13222v1](http://arxiv.org/abs/2112.13222v1)
 - 2021-12-24, **3D Point Cloud Reconstruction and SLAM as an Input**, Ziyu Li et.al., Paper: [http://arxiv.org/abs/2112.12907v1](http://arxiv.org/abs/2112.12907v1)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Visual SLAM / VO
 
@@ -1359,7 +1361,7 @@
 - 2026-12-02, **GyroViBA: Gyroscope-Guided Correspondence and Differentiable Bundle Adjustment for Visual Odometry**, Yuqing Wang et.al., Paper: [http://arxiv.org/abs/2612.03749v1](http://arxiv.org/abs/2612.03749v1)
 - 2026-12-01, **RACE: Real-Time Adaptive Camera Calibration via Control Theory**, Hemant Kumar et.al., Paper: [http://arxiv.org/abs/2612.02807v1](http://arxiv.org/abs/2612.02807v1)
 - 2026-11-27, **Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight**, Yusuf Günel et.al., Paper: [http://arxiv.org/abs/2612.00042v1](http://arxiv.org/abs/2612.00042v1), Code: **[https://github.com/YusufGUNEL/GeoAnchor](https://github.com/YusufGUNEL/GeoAnchor)**
-- 2026-12-01, **FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry**, Haoda Zhu et.al., Paper: [http://arxiv.org/abs/2611.40722v2](http://arxiv.org/abs/2611.40722v2)
+- 2026-12-03, **FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry**, Haoda Zhu et.al., Paper: [http://arxiv.org/abs/2611.40722v3](http://arxiv.org/abs/2611.40722v3)
 - 2026-11-28, **5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview**, Benjamin Kiefer et.al., Paper: [http://arxiv.org/abs/2611.38779v1](http://arxiv.org/abs/2611.38779v1), Venue: **WACV 2027**
 - 2026-11-26, **StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos**, Kerui Ren et.al., Paper: [http://arxiv.org/abs/2611.36203v1](http://arxiv.org/abs/2611.36203v1)
 - 2026-11-24, **ROVO: Robust Rotation-Only Visual Odometry for UAVs at Low and Moderate Altitudes**, Xiaokai Song et.al., Paper: [http://arxiv.org/abs/2611.32475v1](http://arxiv.org/abs/2611.32475v1), Code: **[https://github.com/sssxxxkkkk/ROVO](https://github.com/sssxxxkkkk/ROVO)**
@@ -1456,12 +1458,12 @@
 - 2026-06-18, **Gaussian Process Prior Variational Autoencoder for Endoscopic Videos**, Ivan De Boi et.al., Paper: [http://arxiv.org/abs/2606.19908v1](http://arxiv.org/abs/2606.19908v1)
 - 2026-06-18, **MMD-SLAM: Structure-Enhanced Multi-Meta Gaussian Distribution-Guided Visual SLAM**, Fan Zhu et.al., Paper: [http://arxiv.org/abs/2606.19874v1](http://arxiv.org/abs/2606.19874v1), Venue: **ICRA 2026**
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## LiDAR SLAM
 
 - 2026-11-30, **LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization**, Xiaoji Niu et.al., Paper: [http://arxiv.org/abs/2611.41363v1](http://arxiv.org/abs/2611.41363v1)
-- 2026-12-01, **FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry**, Haoda Zhu et.al., Paper: [http://arxiv.org/abs/2611.40722v2](http://arxiv.org/abs/2611.40722v2)
+- 2026-12-03, **FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry**, Haoda Zhu et.al., Paper: [http://arxiv.org/abs/2611.40722v3](http://arxiv.org/abs/2611.40722v3)
 - 2026-12-02, **DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping**, Haoda Zhu et.al., Paper: [http://arxiv.org/abs/2611.40511v2](http://arxiv.org/abs/2611.40511v2)
 - 2026-11-30, **Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking**, Jinkun Cao et.al., Paper: [http://arxiv.org/abs/2611.40248v1](http://arxiv.org/abs/2611.40248v1)
 - 2026-11-27, **SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM**, Yingyu Wang et.al., Paper: [http://arxiv.org/abs/2611.38137v1](http://arxiv.org/abs/2611.38137v1)
@@ -1538,7 +1540,7 @@
 - 2026-06-18, **Motor Angular Speed Preintegration for Multirotor UAV State Estimation**, Matěj Petrlík et.al., Paper: [http://arxiv.org/abs/2606.19929v1](http://arxiv.org/abs/2606.19929v1)
 - 2026-06-24, **FAST-LIVGO: A Degeneracy-Robust LiDAR-Inertial-Visual-GNSS Fusion Odometry**, Zhiyu Chen et.al., Paper: [http://arxiv.org/abs/2606.19190v2](http://arxiv.org/abs/2606.19190v2), Venue: **IROS 2026**
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Visual-Inertial SLAM
 
@@ -1618,7 +1620,7 @@
 - 2026-06-08, **Dual Quaternion-Based Unscented Kalman Filter with Visual Inertial Odometry for Navigation in GPS-Denied Environments**, Mohamed Khalifa et.al., Paper: [http://arxiv.org/abs/2606.09292v1](http://arxiv.org/abs/2606.09292v1)
 - 2026-06-03, **Uncertainty-Aware Adaptive Sensor Fusion for Autonomous Navigation**, Simegnew Yihunie Alaba et.al., Paper: [http://arxiv.org/abs/2606.05437v1](http://arxiv.org/abs/2606.05437v1)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Event-based SLAM
 
@@ -1643,7 +1645,7 @@
 - 2026-03-15, **eNavi: Event-based Imitation Policies for Low-Light Indoor Mobile Robot Navigation**, Prithvi Jai Ramesh et.al., Paper: [http://arxiv.org/abs/2603.14397v1](http://arxiv.org/abs/2603.14397v1)
 - 2026-03-09, **Edged USLAM: Edge-Aware Event-Based SLAM with Learning-Based Depth Priors**, Şebnem Sarıözkan et.al., Paper: [http://arxiv.org/abs/2603.08150v1](http://arxiv.org/abs/2603.08150v1), Code: **[https://github.com/sebnem-byte/Edged-USLAM](https://github.com/sebnem-byte/Edged-USLAM)**, Venue: **ICRA 2026**
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Underwater / Radar SLAM
 
@@ -1683,7 +1685,7 @@
 - 2026-04-27, **Pushing Radar Odometry Beyond the Pavement: Current Capabilities and Challenges**, Shaunak Kolhe et.al., Paper: [http://arxiv.org/abs/2604.24674v1](http://arxiv.org/abs/2604.24674v1)
 - 2026-04-24, **Equivariant Filter for Radar-Inertial Odometry**, Giulio Delama et.al., Paper: [http://arxiv.org/abs/2604.23033v1](http://arxiv.org/abs/2604.23033v1)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Semantic SLAM
 
@@ -1706,7 +1708,7 @@
 - 2026-05-11, **Exploring 6D Object Pose Estimation with Deformation**, Zhiqiang Liu et.al., Paper: [http://arxiv.org/abs/2604.06720v2](http://arxiv.org/abs/2604.06720v2), Venue: **CVPR 2026**
 - 2026-05-23, **M2H-MX: Multi-Task Semantic and Geometric Perception for Real-Time Monocular 3D Scene Graph Construction**, U. V. B. L. Udugama et.al., Paper: [http://arxiv.org/abs/2603.29236v2](http://arxiv.org/abs/2603.29236v2)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Dynamic SLAM
 
@@ -1738,7 +1740,7 @@
 - 2026-04-28, **Flow4DGS-SLAM: Optical Flow-Guided 4D Gaussian Splatting SLAM**, Yunsong Wang et.al., Paper: [http://arxiv.org/abs/2604.22339v2](http://arxiv.org/abs/2604.22339v2)
 - 2026-04-14, **GGD-SLAM: Monocular 3DGS SLAM Powered by Generalizable Motion Model for Dynamic Environments**, Yi Liu et.al., Paper: [http://arxiv.org/abs/2604.12837v1](http://arxiv.org/abs/2604.12837v1), Venue: **ICRA 2026**
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Active SLAM
 
@@ -1830,7 +1832,7 @@
 - 2026-06-13, **Exact, Efficient, and Safe Occlusion-Aware Planning Using AH-Polyhedrons**, Long Kiu Chung et.al., Paper: [http://arxiv.org/abs/2606.15046v1](http://arxiv.org/abs/2606.15046v1)
 - 2026-06-11, **Active Perception for Radio Map Reconstruction in Uncharted 3D Air-Ground Environments**, Wenlihan Lu et.al., Paper: [http://arxiv.org/abs/2606.12844v1](http://arxiv.org/abs/2606.12844v1)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Continual / Lifelong SLAM
 
@@ -1849,7 +1851,7 @@
 - 2024-07-22, **Memory Management for Real-Time Appearance-Based Loop Closure Detection**, Mathieu Labbé et.al., Paper: [http://arxiv.org/abs/2407.15890v1](http://arxiv.org/abs/2407.15890v1)
 - 2024-03-28, **Towards Long Term SLAM on Thermal Imagery**, Colin Keil et.al., Paper: [http://arxiv.org/abs/2403.19885v1](http://arxiv.org/abs/2403.19885v1), Code: **[https://github.com/neufieldrobotics/IRSLAM_Baseline](https://github.com/neufieldrobotics/IRSLAM_Baseline)**, Venue: **IROS 2024**
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Collaborative / Multi-Robot SLAM
 
@@ -1868,10 +1870,11 @@
 - 2026-03-01, **riMESA: Consensus ADMM for Real-World Collaborative SLAM**, Daniel McGann et.al., Paper: [http://arxiv.org/abs/2603.01178v1](http://arxiv.org/abs/2603.01178v1)
 - 2026-02-18, **Markerless Robot Detection and 6D Pose Estimation for Multi-Agent SLAM**, Markus Rueggeberg et.al., Paper: [http://arxiv.org/abs/2602.16308v1](http://arxiv.org/abs/2602.16308v1), Venue: **ICRA 2026**
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Loop Closure / Place Recognition
 
+- 2026-12-03, **SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos**, Yuzheng Liu et.al., Paper: [http://arxiv.org/abs/2612.05911v1](http://arxiv.org/abs/2612.05911v1), Code: **[https://github.com/PKU-VCL-3DV/SLAM3R-V2](https://github.com/PKU-VCL-3DV/SLAM3R-V2)**
 - 2026-12-01, **Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning**, Zhenyu Li et.al., Paper: [http://arxiv.org/abs/2612.01396v1](http://arxiv.org/abs/2612.01396v1)
 - 2026-12-01, **Anchorless Robot SLAM with UWB Radar: Per-Reflection AoA and Metric Loop Closure**, Thomas Vreys et.al., Paper: [http://arxiv.org/abs/2612.01307v1](http://arxiv.org/abs/2612.01307v1), Venue: **RA-L**
 - 2026-11-27, **Localization Is Sufficient for GPS-Denied Aerial Navigation**, Rukai Gao et.al., Paper: [http://arxiv.org/abs/2611.37888v1](http://arxiv.org/abs/2611.37888v1)
@@ -1994,10 +1997,11 @@
 - 2026-06-24, **GeoFlow-SLAM++: A Robust Multi-Camera Visual-Inertial SLAM System with Relocalization**, Wei Feng et.al., Paper: [http://arxiv.org/abs/2606.22051v2](http://arxiv.org/abs/2606.22051v2)
 - 2026-06-17, **Spatially Stratified Distillation for Heterogeneous Radar Place Recognition**, Sagun Singh Shrestha et.al., Paper: [http://arxiv.org/abs/2606.18687v1](http://arxiv.org/abs/2606.18687v1), Venue: **ICRA**
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Gaussian Splatting SLAM
 
+- 2026-12-03, **Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes**, Gaia Borghi et.al., Paper: [http://arxiv.org/abs/2612.06255v1](http://arxiv.org/abs/2612.06255v1)
 - 2026-12-01, **PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes**, Sibaek Lee et.al., Paper: [http://arxiv.org/abs/2612.01495v1](http://arxiv.org/abs/2612.01495v1), Code: **[https://github.com/Lab-of-AI-and-Robotics/PhysMap](https://github.com/Lab-of-AI-and-Robotics/PhysMap)**
 - 2026-11-27, **Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM**, Phuc Nguyen Xuan et.al., Paper: [http://arxiv.org/abs/2611.37444v1](http://arxiv.org/abs/2611.37444v1)
 - 2026-11-25, **$S^3$: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM**, Karthik Shaji et.al., Paper: [http://arxiv.org/abs/2611.35174v1](http://arxiv.org/abs/2611.35174v1)
@@ -2059,10 +2063,20 @@
 - 2026-06-18, **MMD-SLAM: Structure-Enhanced Multi-Meta Gaussian Distribution-Guided Visual SLAM**, Fan Zhu et.al., Paper: [http://arxiv.org/abs/2606.19874v1](http://arxiv.org/abs/2606.19874v1), Venue: **ICRA 2026**
 - 2026-06-10, **Triangle Splatting SLAM**, Nicholas Fry et.al., Paper: [http://arxiv.org/abs/2605.31419v2](http://arxiv.org/abs/2605.31419v2)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Foundation-SLAM (VLA/VLM)
 
+- 2026-12-03, **Agentic Policies: A Tutorial**, Benjamin A. Christie et.al., Paper: [http://arxiv.org/abs/2612.06301v1](http://arxiv.org/abs/2612.06301v1)
+- 2026-12-03, **SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning**, Aditya Dutt et.al., Paper: [http://arxiv.org/abs/2612.06289v1](http://arxiv.org/abs/2612.06289v1)
+- 2026-12-03, **Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**, Xinyue Zhu et.al., Paper: [http://arxiv.org/abs/2612.06252v1](http://arxiv.org/abs/2612.06252v1)
+- 2026-12-03, **S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**, Jiahang Bai et.al., Paper: [http://arxiv.org/abs/2612.06133v1](http://arxiv.org/abs/2612.06133v1)
+- 2026-12-03, **PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation**, Xiaoye Wang et.al., Paper: [http://arxiv.org/abs/2612.06124v1](http://arxiv.org/abs/2612.06124v1)
+- 2026-12-03, **SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**, Haoxiang Ma et.al., Paper: [http://arxiv.org/abs/2612.06090v1](http://arxiv.org/abs/2612.06090v1)
+- 2026-12-03, **Exploration through Splicing**, Itay Hazan et.al., Paper: [http://arxiv.org/abs/2612.06076v1](http://arxiv.org/abs/2612.06076v1)
+- 2026-12-03, **Scaling Neural Network Verification with Distributed $αβ$-CROWN**, Lei Huang et.al., Paper: [http://arxiv.org/abs/2612.06067v1](http://arxiv.org/abs/2612.06067v1)
+- 2026-12-03, **DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks**, Minghao Liu et.al., Paper: [http://arxiv.org/abs/2612.06043v1](http://arxiv.org/abs/2612.06043v1)
+- 2026-12-03, **Next-WAM: Any-to-any World Action Model for Robotic Manipulation**, Dongming Wu et.al., Paper: [http://arxiv.org/abs/2612.05971v1](http://arxiv.org/abs/2612.05971v1)
 - 2026-12-03, **NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation**, Yunjie Wang et.al., Paper: [http://arxiv.org/abs/2612.05398v1](http://arxiv.org/abs/2612.05398v1)
 - 2026-12-03, **UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions**, Weisheng Gong et.al., Paper: [http://arxiv.org/abs/2612.05393v1](http://arxiv.org/abs/2612.05393v1)
 - 2026-12-03, **Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies**, Jianheng Hu et.al., Paper: [http://arxiv.org/abs/2612.05317v1](http://arxiv.org/abs/2612.05317v1), Code: **[https://github.com/dreamkeeperhu/Pass-Critic](https://github.com/dreamkeeperhu/Pass-Critic)**, Venue: **AAAI 2027**
@@ -3017,7 +3031,7 @@
 - 2026-07-01, **GEAR-Seg: A Grounded Explainable Agent for Reasoning Segmentation and Data Engine**, Yanan Wang et.al., Paper: [http://arxiv.org/abs/2607.00544v1](http://arxiv.org/abs/2607.00544v1)
 - 2026-07-01, **Cross4D-JEPA: Dense Cross-modal Correspondence Distillation for 4D Point Cloud Representation Learning**, Trung Thanh Nguyen et.al., Paper: [http://arxiv.org/abs/2607.00514v1](http://arxiv.org/abs/2607.00514v1)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## NeRF / Implicit SLAM
 
@@ -4604,7 +4618,7 @@
 - 2022-07-29, **Neural Density-Distance Fields**, Itsuki Ueda et.al., Paper: [http://arxiv.org/abs/2207.14455v1](http://arxiv.org/abs/2207.14455v1), Code: **[https://github.com/ueda0319/neddf](https://github.com/ueda0319/neddf)**
 - 2022-07-27, **Is Attention All NeRF Needs?**, Mukund Varma T et.al., Paper: [http://arxiv.org/abs/2207.13298v1](http://arxiv.org/abs/2207.13298v1)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## SFM
 
@@ -4990,12 +5004,13 @@
 - 2021-12-10, **MegBA: A High-Performance and Distributed Library for Large-Scale Bundle Adjustment**, Jie Ren et.al., Paper: [http://arxiv.org/abs/2112.01349v2](http://arxiv.org/abs/2112.01349v2), Code: **[https://github.com/megviirobot/megba](https://github.com/megviirobot/megba)**
 - 2021-11-11, **Multi-Resolution Elevation Mapping and Safe Landing Site Detection with Applications to Planetary Rotorcraft**, Pascal Schoppmann et.al., Paper: [http://arxiv.org/abs/2111.06271v1](http://arxiv.org/abs/2111.06271v1)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Visual Localization
 
+- 2026-12-03, **CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting**, Haoren Zheng et.al., Paper: [http://arxiv.org/abs/2612.05662v1](http://arxiv.org/abs/2612.05662v1)
 - 2026-12-03, **Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation**, Eunjin Son et.al., Paper: [http://arxiv.org/abs/2612.04982v1](http://arxiv.org/abs/2612.04982v1)
-- 2026-12-02, **OrthoSLAM: Aerial Localization and Mapping without a Surface Model**, Oussema Dhaouadi et.al., Paper: [http://arxiv.org/abs/2612.04261v1](http://arxiv.org/abs/2612.04261v1)
+- 2026-12-03, **OrthoSLAM: Aerial Localization and Mapping without a Surface Model**, Oussema Dhaouadi et.al., Paper: [http://arxiv.org/abs/2612.04261v2](http://arxiv.org/abs/2612.04261v2), Code: **[https://github.com/tum-vision/OrthoSLAM](https://github.com/tum-vision/OrthoSLAM)**
 - 2026-12-02, **Human-centric Content-based Image Retrieval for the Visual Arts**, Nicolas Nadisic et.al., Paper: [http://arxiv.org/abs/2612.03723v1](http://arxiv.org/abs/2612.03723v1)
 - 2026-12-02, **Asymmetric Query and Static Gallery Calibration for Frozen Composed Image Retrieval**, Jiaxuan Li et.al., Paper: [http://arxiv.org/abs/2612.03666v1](http://arxiv.org/abs/2612.03666v1), Code: **[https://github.com/Xuanzikun/RGCC](https://github.com/Xuanzikun/RGCC)**
 - 2026-12-02, **BrainCARVE: Visual-Semantic Knowledge-Grounded Multimodal Relational Learning for Unpaired Brain Decoding**, Wenjie Cai et.al., Paper: [http://arxiv.org/abs/2612.03320v1](http://arxiv.org/abs/2612.03320v1)
@@ -6222,7 +6237,7 @@
 - 2021-09-20, **Efficient shape mapping through dense touch and vision**, Sudharshan Suresh et.al., Paper: [http://arxiv.org/abs/2109.09884v1](http://arxiv.org/abs/2109.09884v1)
 - 2021-09-15, **S3LAM: Structured Scene SLAM**, Mathieu Gonzalez et.al., Paper: [http://arxiv.org/abs/2109.07339v1](http://arxiv.org/abs/2109.07339v1)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Keypoint Detection
 
@@ -6497,7 +6512,7 @@
 - 2021-12-19, **GPU optimization of the 3D Scale-invariant Feature Transform Algorithm and a Novel BRIEF-inspired 3D Fast Descriptor**, Jean-Baptiste Carluer et.al., Paper: [http://arxiv.org/abs/2112.10258v1](http://arxiv.org/abs/2112.10258v1), Code: **[https://github.com/carluerjb/3d_sift_cuda](https://github.com/carluerjb/3d_sift_cuda)**
 - 2021-12-16, **Masked Feature Prediction for Self-Supervised Visual Pre-Training**, Chen Wei et.al., Paper: [http://arxiv.org/abs/2112.09133v1](http://arxiv.org/abs/2112.09133v1)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Image Matching
 
@@ -6785,7 +6800,7 @@
 - 2021-11-29, **Zero-Shot Image-to-Text Generation for Visual-Semantic Arithmetic**, Yoad Tewel et.al., Paper: [http://arxiv.org/abs/2111.14447v1](http://arxiv.org/abs/2111.14447v1), Code: **[https://github.com/yoadtew/zero-shot-image-to-text](https://github.com/yoadtew/zero-shot-image-to-text)**
 - 2021-11-29, **Heterogeneous Visible-Thermal and Visible-Infrared Face Recognition using Unit-Class Loss and Cross-Modality Discriminator**, Usman Cheema et.al., Paper: [http://arxiv.org/abs/2111.14339v1](http://arxiv.org/abs/2111.14339v1)
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/thanhnguyencanh/SLAM-Resources.svg?style=for-the-badge
 [contributors-url]: https://github.com/thanhnguyencanh/SLAM-Resources/graphs/contributors
